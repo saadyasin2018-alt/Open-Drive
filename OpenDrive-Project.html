@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#080d16">
+<title>OpenDrive — Smart Automotive Platform</title>
+<style>
+:root{color-scheme:dark;--bg:#080d16;--panel:#111a28;--line:#243247;--text:#eef4ff;--muted:#a8b6c9;--accent:#6ee7d2;--blue:#83aaff}
+*{box-sizing:border-box}body{margin:0;background:radial-gradient(ellipse at 80% -10%,#18304a 0,transparent 42%),var(--bg);color:var(--text);font:16px/1.6 -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}
+main{max-width:900px;margin:auto;padding:26px 18px 56px}.top{display:flex;align-items:center;gap:12px;color:var(--muted);font-size:13px;letter-spacing:.12em;text-transform:uppercase}.mark{width:38px;height:38px;border:1px solid #426174;border-radius:12px;display:grid;place-items:center;color:var(--accent);font-weight:800;font-size:19px}
+.hero{padding:62px 0 36px}.eyebrow{color:var(--accent);font-size:12px;letter-spacing:.16em;text-transform:uppercase;font-weight:700}h1{font-size:clamp(42px,10vw,76px);line-height:1.02;letter-spacing:-.055em;margin:14px 0}h1 span{color:var(--accent)}.lead{max-width:660px;color:#c1ccda;font-size:18px}.status{display:inline-block;margin-top:16px;padding:6px 11px;border:1px solid #6d6337;border-radius:99px;color:#f1d98a;font-size:12px}
+section{margin-top:30px}.section-head{font-size:22px;letter-spacing:-.02em;margin:0 0 14px}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:12px}.card{background:linear-gradient(145deg,#142033,#0e1724);border:1px solid var(--line);border-radius:17px;padding:18px}.card h3{margin:0 0 7px;font-size:16px}.card p{margin:0;color:var(--muted);font-size:14px}.num{color:var(--accent);font-size:12px;font-weight:700;letter-spacing:.1em}.panel{background:#0e1724;border:1px solid var(--line);border-radius:17px;padding:20px}.panel p{color:var(--muted);margin:8px 0}.steps{padding-left:20px;color:var(--muted)}.steps li{padding:5px 0}.callout{border-left:3px solid var(--accent);padding:4px 0 4px 15px;color:#c4d0df}.footer{border-top:1px solid var(--line);margin-top:42px;padding-top:20px;color:#8291a6;font-size:13px}a{color:var(--blue)}.pill{display:inline-block;border:1px solid var(--line);border-radius:8px;padding:5px 9px;margin:4px 5px 0 0;color:#c5d1e2;font-size:12px}
+</style>
+</head>
+<body>
+<main>
+  <div class="top"><div class="mark">O</div><div>OpenDrive · Project overview</div></div>
+  <header class="hero">
+    <div class="eyebrow">Open automotive technology</div>
+    <h1>Make every drive<br><span>more connected.</span></h1>
+    <p class="lead">An adaptable smart automotive dashboard platform bringing vehicle information, navigation, media and connected services together in one modern Android experience.</p>
+    <div class="status">Early development · Hardware validation in progress</div>
+  </header>
+
+  <section>
+    <h2 class="section-head">The idea</h2>
+    <div class="panel">
+      <p>OpenDrive aims to make useful modern automotive technology more accessible to vehicles that may not have advanced factory infotainment or monitoring systems.</p>
+      <p>Development and initial testing are focused on a Suzuki Swift. The longer-term goal is to expand support to vehicles from other manufacturers as compatibility is researched and verified.</p>
+    </div>
+  </section>
+
+  <section>
+    <h2 class="section-head">What we're building</h2>
+    <div class="grid">
+      <article class="card"><div class="num">01 / VEHICLE DATA</div><h3>OBD-II monitoring</h3><p>Read supported engine parameters through compatible diagnostic adapters. Unavailable values are clearly marked.</p></article>
+      <article class="card"><div class="num">02 / DIAGNOSTICS</div><h3>Vehicle health</h3><p>Present supported diagnostic trouble codes, adapter status and available vehicle information.</p></article>
+      <article class="card"><div class="num">03 / NAVIGATION</div><h3>Connected maps</h3><p>Explore embedded maps, GPS positioning, destination search and route information through supported services.</p></article>
+      <article class="card"><div class="num">04 / WEATHER</div><h3>Live conditions</h3><p>Bring current weather and forecasts into the dashboard using a real data provider.</p></article>
+      <article class="card"><div class="num">05 / MEDIA</div><h3>Music experience</h3><p>Use supported Android media controls, track information and audio visualisation where permissions allow.</p></article>
+      <article class="card"><div class="num">06 / PERSONALISATION</div><h3>Driver-focused interface</h3><p>Configurable themes, units and preferences in a clean interface designed for automotive displays.</p></article>
+    </div>
+  </section>
+
+  <section>
+    <h2 class="section-head">Built around real compatibility</h2>
+    <div class="panel">
+      <p class="callout">No fake telemetry. No pretend integrations. A feature is only described as supported after it has been implemented and tested on compatible hardware.</p>
+      <p>Vehicle support can vary by make, model, year, ECU, OBD adapter, Android version and available APIs. Unsupported readings should appear as N/A rather than being simulated.</p>
+    </div>
+  </section>
+
+  <section>
+    <h2 class="section-head">Development roadmap</h2>
+    <div class="grid">
+      <article class="card"><h3>01 · Core platform</h3><p>Stable Android structure, dashboard interface, settings and performance optimisation.</p></article>
+      <article class="card"><h3>02 · OBD-II integration</h3><p>Adapter connection, supported parameter discovery, diagnostics and reconnection handling.</p></article>
+      <article class="card"><h3>03 · Connected services</h3><p>Maps, GPS, destination search, routing and live weather integrations.</p></article>
+      <article class="card"><h3>04 · Media</h3><p>Android media sessions, track metadata and supported audio visualisation.</p></article>
+      <article class="card"><h3>05 · Wider compatibility</h3><p>Test additional vehicles and document verified adapter and vehicle combinations.</p></article>
+      <article class="card"><h3>06 · Public release</h3><p>Improve documentation, testing, privacy, security and installation guidance.</p></article>
+    </div>
+  </section>
+
+  <section>
+    <h2 class="section-head">How Claude supports development</h2>
+    <div class="panel">
+      <p>Claude is used as a development assistant for Android implementation, code review, debugging, OBD-II integration research, API integration, performance optimisation and technical documentation.</p>
+      <p>The goal is to accelerate development while validating features against real hardware instead of relying on visual prototypes or invented data.</p>
+    </div>
+  </section>
+
+  <section>
+    <h2 class="section-head">Project principles</h2>
+    <div>
+      <span class="pill">Real data only</span><span class="pill">Modular architecture</span><span class="pill">Hardware-tested support</span><span class="pill">Resource-aware Android</span><span class="pill">Clear error states</span><span class="pill">Privacy-conscious</span>
+    </div>
+  </section>
+
+  <section>
+    <h2 class="section-head">Project status</h2>
+    <div class="panel">
+      <p>OpenDrive is an early-stage independent project. Its public documentation and roadmap describe the intended direction; they are not a claim that every feature is already available.</p>
+      <p>Compatibility will be expanded gradually as additional vehicles, adapters and head units are tested.</p>
+    </div>
+  </section>
+
+  <footer class="footer">
+    OpenDrive is an independent project and is not affiliated with, endorsed by or officially supported by Suzuki or any other vehicle manufacturer. It is not a replacement for factory instruments, warnings or professional vehicle diagnostics. Always prioritise safe driving and local laws.
+  </footer>
+</main>
+</body>
+</html>
